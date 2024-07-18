@@ -1,7 +1,7 @@
 # Welcome to the Simple UMG System wiki!
 
 # Simple UMG System - Readme - 2024
-Example: https://youtu.be/GPz5icxTedU
+Example: https://youtu.be/JL0UGr5j8fI
 
 # Install the Plugin
 Open Unreal Editor. Click Edit -> Plugins to open the plugin window. Search for Simple UMG and put a check mark at it.
@@ -26,4 +26,4 @@ Open Unreal Editor. Open folder (In Unreal Editor folder tab): All\Engine\Plugin
 ![44](https://github.com/user-attachments/assets/3c94ae50-d797-4b32-b784-0cd5844207d7)
 
 
-Example of can be found @ Youtube: https://youtu.be/GPz5icxTedU
+Example of can be found @ Youtube: https://youtu.be/JL0UGr5j8fI
